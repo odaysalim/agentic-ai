@@ -1,0 +1,11 @@
+# RAGAS Evaluation Dependencies
+# Install these in your local environment (NOT in Docker)
+# Usage: pip install -r evaluation/requirements-eval.txt
+
+ragas>=0.1.0
+datasets>=2.14.0
+openai>=1.0.0
+requests>=2.28.0
+# LlamaIndex for Ollama support (NO langchain)
+llama-index-llms-ollama>=0.1.0
+llama-index-embeddings-ollama>=0.1.0

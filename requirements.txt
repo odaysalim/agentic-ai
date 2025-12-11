@@ -1,0 +1,51 @@
+# Core RAG Framework
+llama-index>=0.10.0
+llama-index-vector-stores-postgres
+llama-index-storage-docstore-postgres
+llama-index-readers-file
+
+# LLM Providers
+llama-index-llms-openai
+llama-index-llms-ollama
+llama-index-embeddings-openai
+llama-index-embeddings-ollama
+
+# OpenAI
+openai>=1.0.0
+
+# Agent Framework
+crewai[tools]>=0.28.0
+
+# Database
+psycopg2-binary
+sqlalchemy
+
+# Document Processing
+docling
+pypdf
+python-docx
+markdown
+
+# Retrieval
+rank_bm25
+llama-index-retrievers-bm25
+
+# Evaluation
+ragas
+datasets
+
+# Observability
+arize-phoenix-otel
+openinference-instrumentation-crewai
+openinference-instrumentation-llama-index
+openinference-instrumentation-openai
+
+# API
+fastapi
+uvicorn[standard]
+pydantic
+
+# Utilities
+python-dotenv
+nest-asyncio
+aiohttp

@@ -1,0 +1,3 @@
+# This folder contains exported embeddings data
+# Export with: ./scripts/export_embeddings.sh
+# Import with: ./scripts/import_embeddings.sh
